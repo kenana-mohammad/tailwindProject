@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind</title>
+    <link href="./dist/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer"
+    />
+
+</head>
+
+<body>
+    <nav class=" p-6  mx-auto bg-white shadow-sm/20  w-full fixed top-0 ">
+        <div class="flex items-center justify-between ">
+            <div class="w-1/3">
+                <img src="./assets/images/logo-light.png" alt="" width="200px">
+            </div>
+            <div class=" flex">
+                <ul class="hidden md:flex justify-between items-center gap-4 
+                cursor-pointer capitalize text-md tracking-wide px-2 space-x-6 text-slate-900 font-medium
+">
+                    <li class="hover:text-slate-500 transition ease-in duration-75">Portofolio</li>
+                    <li class="hover:text-slate-500">about</li>
+                    <li class=" hover:text-slate-500 ">contact</li>
+                    <li class=" hover:text-slate-500 ">social</li>
+                    <li>
+                        <a class="bg-orange-500 py-3 text-white rounded-full hover:bg-slate-900 px-4 hover:text-white">call us
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+            <button id="btn-mobile" class="md:hidden">
+  <i class="fa-solid fa-bars" style="font-size: 24px;"></i>
+
+</button>
+            <button id="btn-mobilex" class="md:hidden none lg:hidden">
+    <i class="fa-solid fa-xmark  icon2   " style="font-size: 24px;"></i>
+
+</button>
+        </div>
+
+
+
+
+
+        </div>
+        <div class="menu    md:hidden  transition duration-300 ease-in-out  mx-auto">
+            <div id="menu-mobile" class="  w-[80vw] absolute flex hidden left-1/2 -translate-x-1/2 top-[77px] rounded-sm border border-gray-300 drop-shadow-lg bg-gray-200/80 mx-auto justify-center items-center ">
+                <ul class="text-center mx-auto flex flex-col justify-center bg-grey-500 py-8 space-y-3 font-bold items-center gap-4 ">
+                    <li class="hover:text-slate-500 transition ease-in duration-75 ">Portofolio</li>
+                    <li class="hover:text-slate-500 ">about</li>
+                    <li class=" hover:text-slate-500 ">contact</li>
+                    <li class=" hover:text-slate-500 ">social</li>
+                    <li>
+                        <a class="bg-orange-500 py-3 text-white rounded-full hover:bg-slate-900 px-4 hover:text-white ">call us
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section id="hero " class="container mx-auto mt-[100px] ">
+        <div class="flex flex-col-reverse md:flex-row justify-between items-center space-x-6 px-6 text-slate-900 ">
+            <div class="w-full md:w/1/2 mx-auto hero flex flex-col justify-center space-y-5 text-center md:text-left py-8 mt-6 ">
+                <h1 class="font-bold text-3xl md:text-5xl ">Rapidly build modern websites without ever leaving your HTML.</h1>
+                <p class="tracking-wider text-md leading-8 ">Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis, delectus sunt? Tempore, iure vitae accusantium odio reprehenderit, necessitatibus eveniet nobis earum quas consectetur architecto distinctio incidunt enim itaque ea quasi!
+
+                </p>
+                <a class="bg-orange-500 py-3 self-center md:self-start text-white rounded-full hover:bg-slate-900 px-4 hover:text-white ">started
+</a>
+            </div>
+            <div class="md:w-1/2 ">
+                <img src="./assets//images/undraw_learning_sketching_nd4f.svg " />
+            </div>
+        </div>
+
+    </section>
+    <section id="author ">
+
+        <div class=" container px-5 mx-auto my-32 text-center ">
+            <h2 class="font-bold text-4xl ">“Best practices” don’t actually work.
+            </h2>
+            <p class="max-w-5xl mt-8 mx-auto ">
+                I’ve written a few thousand words on why traditional “semantic class names” are the reason CSS is hard to maintain, but the truth is you’re never going to believe me until you actually try it. If you can suppress the urge to retch long enough to give
+                it a chance, I really think you’ll wonder how you ever worked with CSS any other way.
+
+            </p>
+            <div class="flex flex-col md:flex-row mt-10 md:space-x-5 md:space-y-0 space-x-0 space-y-5 ">
+                <div class="bg-slate-200 flex flex-col md:w-1/3 space-y-2 rounded-lg border p-6 border-slate-200 item-center ">
+                    <img src="./assets/images/marcel.jpg " class="w-16 rounded-full mx-auto -mt-12 " />
+                    <h5 class="font-bold text-lg text-slate-900 ">kiii</h5>
+                    <p class="text-sm leading-4 ">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Reiciendis itaque ipsam, atque temporibus dignissimos natus qui error quisquam, id minus, voluptas labore? Repellendus pariatur laborum, impedit vitae quisquam ipsam nihil.</p>
+                </div>
+                <div class="bg-slate-200 flex flex-col md:w-1/3 space-y-2 rounded-lg border p-6 border-slate-300 item-center ">
+                    <img src="./assets/images/madeline.jpg " class="w-16 rounded-full mx-auto -mt-12 " />
+                    <h5 class="font-bold text-lg text-slate-900 ">Madeline Bauer</h5>
+                    <p class="text-sm leading-4 ">I have no design skills and with Tailwind I can actually make good looking websites with ease and it 's everything I ever wanted in a CSS framework</p>
+                </div>
+                <div class="bg-slate-200 flex flex-col md:w-1/3 space-y-2 rounded-lg border p-6 border-slate-200 item-center ">
+                    <img src="./assets/images/n.jpg " class="w-16 rounded-full mx-auto -mt-12 " />
+                    <h5 class="font-bold text-lg text-slate-900 ">Marcel Khalifa
+                    </h5>
+                    <p class="text-sm leading-4 ">I started using @tailwindcss. I instantly fell in love with their responsive modifiers, thorough documentation, and how easy it was customizing color palettes.</p>
+                </div>
+
+
+            </div>
+        </div>
+
+    </section>
+    <!-- footer -->
+    <footer class="bg-slate-900 ">
+        <div class="container mx-auto text-white px-5 py-10 flex flex-col-reverse md:flex-row justify-between items-center gap-5 ">
+            <div class="flex flex-col md:items-center space-y-8 md:space-y-3 justify-between items-center ">
+                <div class=" ">
+                    <img src="./assets/images/logo-dark.png " alt=" " class="h-8 ">
+                </div>
+                <div class="flex space-x-4 items-center ">
+                    <a href=" "> <i class="fa-brands fa-square-facebook text-3xl "></i>
+                    </a>
+                    <a href=" "><i class="fa-brands fa-square-instagram text-3xl "></i>
+                </a>
+                    <a href=" "><i class="fa-brands fa-twitter text-3xl "></i>
+                </a>
+                    <a> <i class="fa-brands fa-linkedin text-3xl "></i></a>
+                </div>
+            </div>
+
+            <div class="flex justify-around space-x-32 items-center space-y-2 md:space-y-0 ">
+                <div class="flex flex-col space-y-3 ">
+                    <a href=" " class="hover:text-slate-300 "> Home</a>
+                    <a href=" " class="hover:text-slate-300 ">About</a>
+                    <a href=" " class="hover:text-slate-300 ">contact</a>
+
+                </div>
+                <div class="flex flex-col space-y-3 ">
+                    <a href=" " class="hover:text-slate-300 "> privcy</a>
+                    <a href=" " class="hover:text-slate-300 ">terms</a>
+                    <a href=" " class="hover:text-slate-300 ">helps</a>
+
+                </div>
+            </div>
+            <div class="flex flex-col justify-between space-y-3 items-center ">
+                <form action=" " class="flex space-x-1 justify-between ">
+                    <input type="text " placeholder="Subscribe to Newsletter " class=" bg-white text-slate-600 rounded-full flex-1 py-2 px-6 ">
+                    <button class="bg-orange-500 rounded-full px-4 py-2 hover:bg-slate-500 ">Go</button>
+                </form>
+                <div class="hidden md:block ">Copyright © 2025, All Rights Reserved</div>
+
+            </div>
+        </div>
+    </footer>
+    <script src="./dist/js/script.js "></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/js/all.min.js " integrity="sha512-gBYquPLlR76UWqCwD06/xwal4so02RjIR0oyG1TIhSGwmBTRrIkQbaPehPF8iwuY9jFikDHMGEelt0DtY7jtvQ==" crossorigin=" anonymous " referrerpolicy="no-referrer "></script>
+</body>
+
+</html>
+
+</html>
